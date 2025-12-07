@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zenith Prime LLC - Premium Milkshakes</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      /* Specific styling for the category page header (reused structure) */
+      .category-hero {
+        background-color: var(--navy-blue);
+        color: var(--white);
+        padding: 120px 5% 40px;
+        text-align: center;
+        border-bottom: 5px solid var(--gold);
+      }
+      .category-hero h2 {
+        font-size: 3rem;
+        color: var(--gold);
+        margin-bottom: 10px;
+      }
+      .category-hero p {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+      }
+      .back-link {
+        display: inline-block;
+        color: var(--gold);
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 15px;
+        border: 1px solid var(--gold);
+        border-radius: 5px;
+        transition: background-color 0.3s;
+      }
+      .back-link:hover {
+        background-color: var(--gold);
+        color: var(--navy-blue);
+      }
+
+      /* Adjust main layout for the full category view */
+      main {
+        padding-top: 20px;
+      }
+
+      #milkshake-list .product-list {
+        justify-content: start;
+      }
+
+      #milkshake-list .product-card {
+        flex: 1 1 calc(30% - 20px);
+        margin-bottom: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="category-hero">
+      <h2>🥛 Zenith Prime Milkshakes</h2>
+      <p>
+        Thick, rich, and creamy. Our premium milkshakes are blended with
+        top-tier ice cream and decadent ingredients.
+      </p>
+      <a href="index.html#milkshakes" class="back-link"
+        ><i class="fas fa-chevron-left"></i> Back to Main Menu</a
+      >
+    </div>
+
+    <main id="milkshake-list">
+      <div class="product-list">
+        <div class="product-card">
+          <img
+            src="placeholder_shake_chocolate.jpg"
+            alt="Velvet Chocolate Shake"
+          />
+          <h4>Velvet Chocolate Dream</h4>
+          <p>
+            Triple chocolate blend, fudgy syrup, and topped with chocolate
+            shavings and whipped cream.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Velvet Chocolate Dream Shake')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Velvet Chocolate Dream Shake')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="placeholder_shake_caramel.jpg"
+            alt="Salted Caramel Gold Shake"
+          />
+          <h4>Salted Caramel Gold</h4>
+          <p>
+            Sweet caramel swirled with a touch of sea salt, blended into vanilla
+            bean ice cream.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Salted Caramel Gold Shake')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Salted Caramel Gold Shake')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="placeholder_shake_strawberry.jpg"
+            alt="Strawberry Cheesecake Shake"
+          />
+          <h4>Strawberry Cheesecake Crush</h4>
+          <p>
+            Fresh strawberry puree mixed with cheesecake chunks and a graham
+            cracker crumble rim.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Strawberry Cheesecake Crush')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Strawberry Cheesecake Crush')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="placeholder_shake_oreo.jpg" alt="Oreo Cookie Blast Shake" />
+          <h4>Oreo Cookie Blast</h4>
+          <p>
+            Packed with crushed Oreos, vanilla ice cream, and a smooth chocolate
+            base.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Oreo Cookie Blast Shake')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Oreo Cookie Blast Shake')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="placeholder_shake_mocha.jpg"
+            alt="Mocha Espresso Buzz Shake"
+          />
+          <h4>☕ Mocha Espresso Buzz</h4>
+          <p>
+            A caffeine kick! Rich coffee shot blended with chocolate ice cream
+            and a hint of cinnamon.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Mocha Espresso Buzz Shake')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Mocha Espresso Buzz Shake')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="placeholder_shake_vanilla.jpg"
+            alt="Plain Vanilla Classic"
+          />
+          <h4>Classic Vanilla Bean</h4>
+          <p>
+            Simple, smooth, and perfect. Made with real vanilla bean extract and
+            creamy whole milk.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Classic Vanilla Bean Shake')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Classic Vanilla Bean Shake')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Zenith Prime LLC. All rights reserved.</p>
+      <p>Contact: +2348169951500</p>
+    </footer>
+
+    <script>
+      // Re-use the JavaScript functions from index.html
+      const whatsappNumber = "2348169951500";
+
+      function orderProduct(productName) {
+        const orderDetails = `New Order Request:\nProduct: ${productName} (Milkshake Page)\n\n[Please enter your Name, Address, and Quantity here]`;
+        const encodedMessage = encodeURIComponent(orderDetails);
+        const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+        window.open(whatsappURL, "_blank");
+      }
+
+      function shareProduct(productName) {
+        const shareMessage = `I want you to buy me this! Check out the amazing ${productName} from Zenith Prime LLC. Order yours today!`;
+        const encodedMessage = encodeURIComponent(shareMessage);
+        const whatsappURL = `https://wa.me/?text=${encodedMessage}`;
+        window.open(whatsappURL, "_blank");
+      }
+    </script>
+  </body>
+</html>

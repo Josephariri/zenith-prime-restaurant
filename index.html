@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zenith Prime LLC - Gourmet Food & Drinks</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="hero-section">
+      <div class="navbar">
+        <h1 class="logo">ZENITH PRIME LLC</h1>
+        <nav>
+          <ul>
+            <li><a href="#shawarma">Shawarma</a></li>
+            <li><a href="#burger">Burger</a></li>
+            <li><a href="#milkshakes">Milkshakes</a></li>
+            <li><a href="#juices">Fruit Juices</a></li>
+            <li><a href="#barbecue">Barbecue</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="hero-content">
+        <h2>Experience Culinary Perfection</h2>
+        <p>
+          The finest Shawarma, Burgers, BBQ, and refreshing drinks, crafted with
+          prime ingredients.
+        </p>
+        <a href="full_menu.html" class="cta-button">View Full Menu</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="shawarma" class="product-category">
+        <a href="shawarma.html" style="text-decoration: none">
+          <h3 style="cursor: pointer">
+            🌯 Shawarma Selection
+            <i
+              class="fas fa-arrow-right"
+              style="font-size: 1.5rem; color: var(--gold)"
+            ></i>
+          </h3>
+        </a>
+
+        <div class="product-list">
+          <div class="product-card">
+            <img
+              src="placeholder_shawarma.jpg"
+              alt="Classic Chicken Shawarma"
+            />
+            <h4>Classic Chicken Shawarma</h4>
+            <p>
+              Juicy marinated chicken, crisp veggies, and signature sauce in a
+              warm pita.
+            </p>
+            <div class="actions">
+              <button onclick="orderProduct('Classic Chicken Shawarma')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Classic Chicken Shawarma')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div
+            class="product-card"
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              text-align: center;
+            "
+          >
+            <a
+              href="shawarma.html"
+              style="
+                text-decoration: none;
+                color: var(--navy-blue);
+                font-size: 1.2rem;
+                font-weight: 600;
+              "
+            >
+              VIEW ALL 6 SHAWARMAS <br /><i
+                class="fas fa-plus-circle"
+                style="font-size: 3rem; margin-top: 10px"
+              ></i>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section id="burger" class="product-category">
+        <a href="burger.html" style="text-decoration: none">
+          <h3 style="cursor: pointer">
+            🍔 Prime Burgers
+            <i
+              class="fas fa-arrow-right"
+              style="font-size: 1.5rem; color: var(--gold)"
+            ></i>
+          </h3>
+        </a>
+
+        <div class="product-list">
+          <div class="product-card">
+            <img src="placeholder_burger.jpg" alt="Zenith Prime Burger" />
+            <h4>Zenith Prime Signature</h4>
+            <p>
+              Double patty, smoked cheddar, bacon, and Zenith Prime special
+              sauce.
+            </p>
+            <div class="actions">
+              <button onclick="orderProduct('Zenith Prime Signature')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Zenith Prime Signature')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div
+            class="product-card"
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              text-align: center;
+            "
+          >
+            <a
+              href="burger.html"
+              style="
+                text-decoration: none;
+                color: var(--navy-blue);
+                font-size: 1.2rem;
+                font-weight: 600;
+              "
+            >
+              VIEW ALL 6 PRIME BURGERS <br /><i
+                class="fas fa-plus-circle"
+                style="font-size: 3rem; margin-top: 10px"
+              ></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="barbecue" class="product-category">
+        <a href="barbecue.html" style="text-decoration: none">
+          <h3 style="cursor: pointer">
+            🍖 Barbecue Bliss
+            <i
+              class="fas fa-arrow-right"
+              style="font-size: 1.5rem; color: var(--gold)"
+            ></i>
+          </h3>
+        </a>
+
+        <div class="product-list">
+          <div class="product-card">
+            <img src="placeholder_bbq.jpg" alt="Smoked Beef Ribs" />
+            <h4>Smoked Beef Ribs</h4>
+            <p>
+              Tender beef ribs, slow-smoked for 8 hours in our signature rub.
+            </p>
+            <div class="actions">
+              <button onclick="orderProduct('Smoked Beef Ribs')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Smoked Beef Ribs')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div
+            class="product-card"
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              text-align: center;
+            "
+          >
+            <a
+              href="barbecue.html"
+              style="
+                text-decoration: none;
+                color: var(--navy-blue);
+                font-size: 1.2rem;
+                font-weight: 600;
+              "
+            >
+              VIEW ALL 6 BBQ OPTIONS <br /><i
+                class="fas fa-plus-circle"
+                style="font-size: 3rem; margin-top: 10px"
+              ></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="milkshakes" class="product-category">
+        <a href="milkshakes.html" style="text-decoration: none">
+          <h3 style="cursor: pointer">
+            🥛 Premium Milkshakes
+            <i
+              class="fas fa-arrow-right"
+              style="font-size: 1.5rem; color: var(--gold)"
+            ></i>
+          </h3>
+        </a>
+
+        <div class="product-list">
+          <div class="product-card">
+            <img src="placeholder_shake.jpg" alt="Velvet Chocolate Shake" />
+            <h4>Velvet Chocolate Dream</h4>
+            <p>
+              Rich cocoa, vanilla ice cream, topped with whipped cream and
+              chocolate shavings.
+            </p>
+            <div class="actions">
+              <button onclick="orderProduct('Velvet Chocolate Dream Shake')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Velvet Chocolate Dream Shake')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div
+            class="product-card"
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              text-align: center;
+            "
+          >
+            <a
+              href="milkshakes.html"
+              style="
+                text-decoration: none;
+                color: var(--navy-blue);
+                font-size: 1.2rem;
+                font-weight: 600;
+              "
+            >
+              VIEW ALL 6 MILKSHAKES <br /><i
+                class="fas fa-plus-circle"
+                style="font-size: 3rem; margin-top: 10px"
+              ></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="juices" class="product-category">
+        <a href="juices.html" style="text-decoration: none">
+          <h3 style="cursor: pointer">
+            🍹 Fresh Fruit Juices
+            <i
+              class="fas fa-arrow-right"
+              style="font-size: 1.5rem; color: var(--gold)"
+            ></i>
+          </h3>
+        </a>
+
+        <div class="product-list">
+          <div class="product-card">
+            <img src="placeholder_juice.jpg" alt="Tropical Blend Juice" />
+            <h4>Tropical Zenith Blend</h4>
+            <p>Mango, Pineapple, and Ginger—a refreshing vitamin boost.</p>
+            <div class="actions">
+              <button onclick="orderProduct('Tropical Blend Juice')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Tropical Blend Juice')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div
+            class="product-card"
+            style="
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              text-align: center;
+            "
+          >
+            <a
+              href="juices.html"
+              style="
+                text-decoration: none;
+                color: var(--navy-blue);
+                font-size: 1.2rem;
+                font-weight: 600;
+              "
+            >
+              VIEW ALL 6 FRESH JUICES <br /><i
+                class="fas fa-plus-circle"
+                style="font-size: 3rem; margin-top: 10px"
+              ></i>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Zenith Prime LLC. All rights reserved.</p>
+      <p>Contact: +2348169951500</p>
+    </footer>
+
+    <script>
+      const whatsappNumber = "2348169951500"; // No leading '+' or '0' for the URL
+
+      // Function to handle the Order Now button
+      function orderProduct(productName) {
+        // Collect required information (you'll need to expand this with a form for a real site)
+        const orderDetails = `New Order Request:\nProduct: ${productName}\n\n[Please enter your Name, Address, and Quantity here]`;
+
+        // Encode the message and create the WhatsApp URL
+        const encodedMessage = encodeURIComponent(orderDetails);
+        const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+
+        // Open the WhatsApp chat
+        window.open(whatsappURL, "_blank");
+      }
+
+      // Function to handle the Share on WhatsApp button
+      function shareProduct(productName) {
+        const shareMessage = `I want you to buy me this! Check out the amazing ${productName} from Zenith Prime LLC. Order yours today!`;
+
+        // Encode the message
+        const encodedMessage = encodeURIComponent(shareMessage);
+
+        // The wa.me/?text= format is excellent for sharing to status or a contact
+        const whatsappURL = `https://wa.me/?text=${encodedMessage}`;
+
+        // Open the WhatsApp share window
+        window.open(whatsappURL, "_blank");
+      }
+    </script>
+  </body>
+</html>

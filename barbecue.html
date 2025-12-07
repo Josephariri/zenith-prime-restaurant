@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zenith Prime LLC - Barbecue Bliss</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      /* Specific styling for the category page header (reused structure) */
+      .category-hero {
+        background-color: var(--navy-blue);
+        color: var(--white);
+        padding: 120px 5% 40px;
+        text-align: center;
+        border-bottom: 5px solid var(--gold);
+      }
+      .category-hero h2 {
+        font-size: 3rem;
+        color: var(--gold);
+        margin-bottom: 10px;
+      }
+      .category-hero p {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+      }
+      .back-link {
+        display: inline-block;
+        color: var(--gold);
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 15px;
+        border: 1px solid var(--gold);
+        border-radius: 5px;
+        transition: background-color 0.3s;
+      }
+      .back-link:hover {
+        background-color: var(--gold);
+        color: var(--navy-blue);
+      }
+
+      /* Adjust main layout for the full category view */
+      main {
+        padding-top: 20px;
+      }
+
+      #bbq-list .product-list {
+        justify-content: start;
+      }
+
+      #bbq-list .product-card {
+        flex: 1 1 calc(30% - 20px);
+        margin-bottom: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="category-hero">
+      <h2>🍖 Zenith Prime Barbecue Bliss</h2>
+      <p>
+        Slow-smoked, richly seasoned, and grilled to perfection. Get ready for
+        premium barbecue cuts.
+      </p>
+      <a href="index.html#barbecue" class="back-link"
+        ><i class="fas fa-chevron-left"></i> Back to Main Menu</a
+      >
+    </div>
+
+    <main id="bbq-list">
+      <div class="product-list">
+        <div class="product-card">
+          <img src="placeholder_bbq_ribs.jpg" alt="Smoked Beef Ribs" />
+          <h4>Smoked Beef Ribs</h4>
+          <p>
+            Tender beef ribs, slow-smoked for 8 hours in our signature rub and
+            slathered with sweet and tangy BBQ sauce.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Smoked Beef Ribs')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Smoked Beef Ribs')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="placeholder_bbq_chicken.jpg" alt="Zenith BBQ Chicken" />
+          <h4>Zenith BBQ Half Chicken</h4>
+          <p>
+            Juicy half chicken marinated overnight and flame-grilled with our
+            spicy pepper-infused BBQ glaze.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Zenith BBQ Half Chicken')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Zenith BBQ Half Chicken')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="placeholder_bbq_lamb.jpg" alt="Grilled Lamb Skewers" />
+          <h4>Grilled Lamb Skewers (Suya Style)</h4>
+          <p>
+            Marinated cubes of lamb, expertly grilled on skewers with onions and
+            tomatoes. Served with spicy seasoning.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Grilled Lamb Skewers (Suya Style)')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Grilled Lamb Skewers (Suya Style)')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="placeholder_bbq_pork.jpg" alt="Pulled Pork Sandwich" />
+          <h4>Smoky Pulled Pork Sandwich</h4>
+          <p>
+            Slow-cooked pork shoulder, shredded, mixed with smoky sauce, and
+            served on a soft brioche bun with coleslaw.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Smoky Pulled Pork Sandwich')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Smoky Pulled Pork Sandwich')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="placeholder_bbq_fish.jpg" alt="Grilled Fish Platter" />
+          <h4>Grilled Fish Platter</h4>
+          <p>
+            Whole grilled croaker or tilapia (choice of spice level), served
+            with grilled plantains and pepper sauce.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Grilled Fish Platter')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Grilled Fish Platter')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="placeholder_bbq_feast.jpg" alt="Deluxe BBQ Feast" />
+          <h4>Deluxe BBQ Feast (For 2)</h4>
+          <p>
+            A sampler plate featuring ribs, chicken wings, sausage, and pulled
+            meat with two side dishes.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Deluxe BBQ Feast (For 2)')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Deluxe BBQ Feast (For 2)')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Zenith Prime LLC. All rights reserved.</p>
+      <p>Contact: +2348169951500</p>
+    </footer>
+
+    <script>
+      // Re-use the JavaScript functions from index.html
+      const whatsappNumber = "2348169951500";
+
+      function orderProduct(productName) {
+        const orderDetails = `New Order Request:\nProduct: ${productName} (Barbecue Page)\n\n[Please enter your Name, Address, and Quantity here]`;
+        const encodedMessage = encodeURIComponent(orderDetails);
+        const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+        window.open(whatsappURL, "_blank");
+      }
+
+      function shareProduct(productName) {
+        const shareMessage = `I want you to buy me this! Check out the amazing ${productName} from Zenith Prime LLC. Order yours today!`;
+        const encodedMessage = encodeURIComponent(shareMessage);
+        const whatsappURL = `https://wa.me/?text=${encodedMessage}`;
+        window.open(whatsappURL, "_blank");
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zenith Prime LLC - Full Menu</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      /* Reused Category Hero Styling */
+      .category-hero {
+        background-color: var(--navy-blue);
+        color: var(--white);
+        padding: 120px 5% 40px;
+        text-align: center;
+        border-bottom: 5px solid var(--gold);
+      }
+      .category-hero h2 {
+        font-size: 3rem;
+        color: var(--gold);
+        margin-bottom: 10px;
+      }
+      .category-hero p {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+      }
+
+      /* Menu Layout Adjustments */
+      #full-menu-list .product-category {
+        margin-bottom: 70px; /* More space between sections */
+        border-radius: 10px;
+        padding: 30px;
+      }
+      #full-menu-list .product-list {
+        gap: 20px;
+        justify-content: flex-start;
+      }
+      #full-menu-list .product-card {
+        flex: 1 1 calc(33.33% - 20px); /* Three cards per row */
+        min-width: 250px;
+      }
+
+      /* Highlight Section Styling (Most Ordered) */
+      .highlight-section {
+        background-color: var(--gold);
+        color: var(--navy-blue);
+        padding: 40px 5%;
+        margin-bottom: 50px;
+        text-align: center;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      }
+      .highlight-section h3 {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        border-bottom: 3px solid var(--navy-blue);
+        display: inline-block;
+        padding-bottom: 5px;
+      }
+      .highlight-list .product-card {
+        background-color: var(--white);
+      }
+      .highlight-list h4 {
+        color: #cc0000; /* Use a pop color for emphasis */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="category-hero">
+      <h2>✨ The Complete Zenith Prime Menu</h2>
+      <p>
+        Explore every premium item we offer, from our signature burgers to our
+        fresh-squeezed juices.
+      </p>
+      <a href="index.html" class="back-link"
+        ><i class="fas fa-chevron-left"></i> Back to Home</a
+      >
+    </div>
+
+    <main id="full-menu-list">
+      <section class="highlight-section">
+        <h3>⭐ Most Ordered This Week!</h3>
+        <div class="product-list highlight-list">
+          <div class="product-card">
+            <img src="placeholder_shawarma_top.jpg" alt="Top Shawarma" />
+            <h4>#1 Prime Beef & Lamb Shawarma</h4>
+            <p>Our richly spiced beef and lamb blend is the crowd favorite.</p>
+            <div class="actions">
+              <button
+                onclick="orderProduct('Prime Beef & Lamb Shawarma (Top)')"
+              >
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Prime Beef & Lamb Shawarma')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="placeholder_burger_top.jpg" alt="Top Burger" />
+            <h4>#2 Zenith Prime Signature Burger</h4>
+            <p>The original: double patty, bacon jam, and secret sauce.</p>
+            <div class="actions">
+              <button
+                onclick="orderProduct('Zenith Prime Signature Burger (Top)')"
+              >
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Zenith Prime Signature Burger')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="placeholder_shake_top.jpg" alt="Top Milkshake" />
+            <h4>#3 Velvet Chocolate Dream Shake</h4>
+            <p>Indulgent, thick, and perfectly creamy chocolate milkshake.</p>
+            <div class="actions">
+              <button
+                onclick="orderProduct('Velvet Chocolate Dream Shake (Top)')"
+              >
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Velvet Chocolate Dream Shake')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-category" id="full-shawarma">
+        <h3>🌯 Shawarma Selection</h3>
+        <div class="product-list">
+          <div class="product-card">
+            <img
+              src="placeholder_shawarma_chicken.jpg"
+              alt="Classic Chicken Shawarma"
+            />
+            <h4>Classic Chicken Shawarma</h4>
+            <p>
+              Juicy marinated chicken, garlic sauce, fresh veggies, in a grilled
+              pita.
+            </p>
+            <div class="actions">
+              <button onclick="orderProduct('Classic Chicken Shawarma')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Classic Chicken Shawarma')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div class="product-card">
+            <img
+              src="placeholder_shawarma_beef.jpg"
+              alt="Prime Beef & Lamb Shawarma"
+            />
+            <h4>Prime Beef & Lamb Shawarma</h4>
+            <p>A rich blend of spiced beef and tender lamb, slow-roasted.</p>
+            <div class="actions">
+              <button onclick="orderProduct('Prime Beef & Lamb Shawarma')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Prime Beef & Lamb Shawarma')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div class="product-card">
+            <img
+              src="placeholder_shawarma_spicy.jpg"
+              alt="Spicy Prime Special Shawarma"
+            />
+            <h4>🔥 Spicy Prime Special</h4>
+            <p>
+              Signature mix of chicken and beef, infused with a fiery peri-peri
+              sauce.
+            </p>
+            <div class="actions">
+              <button onclick="orderProduct('Spicy Prime Special Shawarma')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Spicy Prime Special Shawarma')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+        </div>
+        <a
+          href="shawarma.html"
+          class="cta-button"
+          style="margin-top: 20px; display: inline-block"
+          >View All Shawarma Options</a
+        >
+      </section>
+
+      <hr />
+
+      <section class="product-category" id="full-burger">
+        <h3>🍔 Prime Burgers</h3>
+        <div class="product-list">
+          <div class="product-card">
+            <img src="placeholder_burger_prime.jpg" alt="Zenith Prime Burger" />
+            <h4>Zenith Prime Signature</h4>
+            <p>Double beef patty, smoked cheddar, house-made bacon jam.</p>
+            <div class="actions">
+              <button onclick="orderProduct('Zenith Prime Signature Burger')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Zenith Prime Signature Burger')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div class="product-card">
+            <img
+              src="placeholder_burger_chicken.jpg"
+              alt="BBQ Ranch Chicken Burger"
+            />
+            <h4>BBQ Ranch Chicken</h4>
+            <p>
+              Grilled chicken breast marinated in smoky BBQ sauce and ranch.
+            </p>
+            <div class="actions">
+              <button onclick="orderProduct('BBQ Ranch Chicken Burger')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('BBQ Ranch Chicken Burger')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="placeholder_burger_vegan.jpg" alt="Vegan Beast Burger" />
+            <h4>🌱 Vegan Beast Burger</h4>
+            <p>Hearty plant-based patty, vegan cheddar, and fresh avocado.</p>
+            <div class="actions">
+              <button onclick="orderProduct('Vegan Beast Burger')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Vegan Beast Burger')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+        </div>
+        <a
+          href="burger.html"
+          class="cta-button"
+          style="margin-top: 20px; display: inline-block"
+          >View All Burger Options</a
+        >
+      </section>
+
+      <hr />
+
+      <section class="product-category" id="full-milkshakes">
+        <h3>🥛 Premium Milkshakes</h3>
+        <div class="product-list">
+          <div class="product-card">
+            <img
+              src="placeholder_shake_chocolate.jpg"
+              alt="Velvet Chocolate Shake"
+            />
+            <h4>Velvet Chocolate Dream</h4>
+            <p>
+              Triple chocolate blend, fudgy syrup, and topped with whipped
+              cream.
+            </p>
+            <div class="actions">
+              <button onclick="orderProduct('Velvet Chocolate Dream Shake')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Velvet Chocolate Dream Shake')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div class="product-card">
+            <img
+              src="placeholder_shake_caramel.jpg"
+              alt="Salted Caramel Gold Shake"
+            />
+            <h4>Salted Caramel Gold</h4>
+            <p>
+              Sweet caramel swirled with a touch of sea salt and vanilla ice
+              cream.
+            </p>
+            <div class="actions">
+              <button onclick="orderProduct('Salted Caramel Gold Shake')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Salted Caramel Gold Shake')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div class="product-card">
+            <img
+              src="placeholder_shake_oreo.jpg"
+              alt="Oreo Cookie Blast Shake"
+            />
+            <h4>Oreo Cookie Blast</h4>
+            <p>
+              Packed with crushed Oreos, vanilla ice cream, and a chocolate
+              base.
+            </p>
+            <div class="actions">
+              <button onclick="orderProduct('Oreo Cookie Blast Shake')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Oreo Cookie Blast Shake')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+        </div>
+        <a
+          href="milkshakes.html"
+          class="cta-button"
+          style="margin-top: 20px; display: inline-block"
+          >View All Milkshake Options</a
+        >
+      </section>
+
+      <hr />
+
+      <section class="product-category" id="full-juices">
+        <h3>🍹 Fresh Fruit Juices</h3>
+        <div class="product-list">
+          <div class="product-card">
+            <img
+              src="placeholder_juice_tropical.jpg"
+              alt="Tropical Blend Juice"
+            />
+            <h4>Tropical Zenith Blend</h4>
+            <p>
+              Mango, Pineapple, Ginger, and a touch of lime. Refreshing and
+              zesty.
+            </p>
+            <div class="actions">
+              <button onclick="orderProduct('Tropical Zenith Blend Juice')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Tropical Zenith Blend Juice')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div class="product-card">
+            <img
+              src="placeholder_juice_green.jpg"
+              alt="Green Power Detox Juice"
+            />
+            <h4>🌿 Green Power Detox</h4>
+            <p>
+              Nutrient-dense mix of Apple, Cucumber, Celery, Spinach, and
+              Ginger.
+            </p>
+            <div class="actions">
+              <button onclick="orderProduct('Green Power Detox Juice')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Green Power Detox Juice')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div class="product-card">
+            <img
+              src="placeholder_juice_orange.jpg"
+              alt="Orange Sunrise Juice"
+            />
+            <h4>Classic Orange Sunrise</h4>
+            <p>Simple, classic, and 100% fresh-squeezed Orange juice.</p>
+            <div class="actions">
+              <button onclick="orderProduct('Classic Orange Sunrise Juice')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Classic Orange Sunrise Juice')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+        </div>
+        <a
+          href="juices.html"
+          class="cta-button"
+          style="margin-top: 20px; display: inline-block"
+          >View All Juice Options</a
+        >
+      </section>
+
+      <hr />
+
+      <section class="product-category" id="full-barbecue">
+        <h3>🍖 Barbecue Bliss</h3>
+        <div class="product-list">
+          <div class="product-card">
+            <img src="placeholder_bbq_ribs.jpg" alt="Smoked Beef Ribs" />
+            <h4>Smoked Beef Ribs</h4>
+            <p>
+              Tender beef ribs, slow-smoked for 8 hours with signature rub and
+              sauce.
+            </p>
+            <div class="actions">
+              <button onclick="orderProduct('Smoked Beef Ribs')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Smoked Beef Ribs')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div class="product-card">
+            <img
+              src="placeholder_bbq_chicken.jpg"
+              alt="Zenith BBQ Half Chicken"
+            />
+            <h4>Zenith BBQ Half Chicken</h4>
+            <p>
+              Flame-grilled half chicken with our spicy pepper-infused BBQ
+              glaze.
+            </p>
+            <div class="actions">
+              <button onclick="orderProduct('Zenith BBQ Half Chicken')">
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Zenith BBQ Half Chicken')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+          <div class="product-card">
+            <img src="placeholder_bbq_lamb.jpg" alt="Grilled Lamb Skewers" />
+            <h4>Grilled Lamb Skewers (Suya Style)</h4>
+            <p>
+              Marinated cubes of lamb, expertly grilled on skewers with spicy
+              seasoning.
+            </p>
+            <div class="actions">
+              <button
+                onclick="orderProduct('Grilled Lamb Skewers (Suya Style)')"
+              >
+                Order Now
+              </button>
+              <button
+                class="share-btn"
+                onclick="shareProduct('Grilled Lamb Skewers (Suya Style)')"
+              >
+                <i class="fab fa-whatsapp"></i> Share
+              </button>
+            </div>
+          </div>
+        </div>
+        <a
+          href="barbecue.html"
+          class="cta-button"
+          style="margin-top: 20px; display: inline-block"
+          >View All Barbecue Options</a
+        >
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Zenith Prime LLC. All rights reserved.</p>
+      <p>Contact: +2348169951500</p>
+    </footer>
+
+    <script>
+      // Re-use the JavaScript functions for ordering and sharing
+      const whatsappNumber = "2348169951500";
+
+      function orderProduct(productName) {
+        const orderDetails = `New Order Request:\nProduct: ${productName} (Full Menu Page)\n\n[Please enter your Name, Address, and Quantity here]`;
+        const encodedMessage = encodeURIComponent(orderDetails);
+        const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+        window.open(whatsappURL, "_blank");
+      }
+
+      function shareProduct(productName) {
+        const shareMessage = `I want you to buy me this! Check out the amazing ${productName} from Zenith Prime LLC. Order yours today!`;
+        const encodedMessage = encodeURIComponent(shareMessage);
+        const whatsappURL = `https://wa.me/?text=${encodedMessage}`;
+        window.open(whatsappURL, "_blank");
+      }
+    </script>
+  </body>
+</html>

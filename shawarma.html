@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zenith Prime LLC - Shawarma Selection</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      /* Specific styling for the category page header */
+      .category-hero {
+        background-color: var(--navy-blue);
+        color: var(--white);
+        padding: 120px 5% 40px;
+        text-align: center;
+        border-bottom: 5px solid var(--gold);
+      }
+      .category-hero h2 {
+        font-size: 3rem;
+        color: var(--gold);
+        margin-bottom: 10px;
+      }
+      .category-hero p {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+      }
+      .back-link {
+        display: inline-block;
+        color: var(--gold);
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 15px;
+        border: 1px solid var(--gold);
+        border-radius: 5px;
+        transition: background-color 0.3s;
+      }
+      .back-link:hover {
+        background-color: var(--gold);
+        color: var(--navy-blue);
+      }
+
+      /* Adjust main layout for the full category view */
+      main {
+        padding-top: 20px;
+      }
+
+      /* Ensure product cards fill space nicely on this dedicated page */
+      #shawarma-list .product-list {
+        justify-content: start;
+      }
+
+      #shawarma-list .product-card {
+        flex: 1 1 calc(30% - 20px); /* Slightly larger cards */
+        margin-bottom: 30px;
+      }
+
+      /* Reusing global styles for product-card, actions, etc. */
+    </style>
+  </head>
+  <body>
+    <div class="category-hero">
+      <h2>🌯 Zenith Prime Shawarma Selection</h2>
+      <p>
+        Expertly spiced, perfectly roasted. Explore our range of premium
+        shawarmas.
+      </p>
+      <a href="index.html#shawarma" class="back-link"
+        ><i class="fas fa-chevron-left"></i> Back to Main Menu</a
+      >
+    </div>
+
+    <main id="shawarma-list">
+      <div class="product-list">
+        <div class="product-card">
+          <img
+            src="placeholder_shawarma_chicken.jpg"
+            alt="Classic Chicken Shawarma"
+          />
+          <h4>Classic Chicken Shawarma</h4>
+          <p>
+            Juicy marinated chicken, garlic sauce, fresh lettuce, tomatoes, and
+            pickled cucumber in a grilled pita.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Classic Chicken Shawarma')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Classic Chicken Shawarma')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="placeholder_shawarma_beef.jpg"
+            alt="Prime Beef & Lamb Shawarma"
+          />
+          <h4>Prime Beef & Lamb Shawarma</h4>
+          <p>
+            A rich blend of spiced beef and tender lamb, topped with tahini and
+            sumac onions. A savory delight.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Prime Beef & Lamb Shawarma')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Prime Beef & Lamb Shawarma')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="placeholder_shawarma_spicy.jpg"
+            alt="Spicy Prime Special Shawarma"
+          />
+          <h4>🔥 Spicy Prime Special</h4>
+          <p>
+            Our signature mix of chicken and beef, infused with a fiery
+            peri-peri sauce and fresh jalapeños.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Spicy Prime Special Shawarma')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Spicy Prime Special Shawarma')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="placeholder_shawarma_cheese.jpg"
+            alt="Cheese Overload Shawarma"
+          />
+          <h4>Cheese Overload Shawarma</h4>
+          <p>
+            Chicken shawarma layered with three types of melted cheese and a
+            creamy cheddar drizzle. Pure indulgence.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Cheese Overload Shawarma')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Cheese Overload Shawarma')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="placeholder_shawarma_veg.jpg"
+            alt="Veggie Delight Shawarma"
+          />
+          <h4>Veggie Delight Shawarma</h4>
+          <p>
+            Grilled halloumi, roasted eggplant, bell peppers, hummus, and
+            tzatziki in wholewheat bread.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Veggie Delight Shawarma')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Veggie Delight Shawarma')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="placeholder_shawarma_platter.jpg"
+            alt="Shawarma Platter (Meal)"
+          />
+          <h4>Shawarma Platter (Meal)</h4>
+          <p>
+            A deconstructed option served with rice, fries, salad, and your
+            choice of chicken or beef shawarma strips.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Shawarma Platter')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Shawarma Platter')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Zenith Prime LLC. All rights reserved.</p>
+      <p>Contact: +2348169951500</p>
+    </footer>
+
+    <script>
+      // Re-use the JavaScript functions from index.html
+      const whatsappNumber = "2348169951500";
+
+      function orderProduct(productName) {
+        const orderDetails = `New Order Request:\nProduct: ${productName} (Shawarma Page)\n\n[Please enter your Name, Address, and Quantity here]`;
+        const encodedMessage = encodeURIComponent(orderDetails);
+        const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+        window.open(whatsappURL, "_blank");
+      }
+
+      function shareProduct(productName) {
+        const shareMessage = `I want you to buy me this! Check out the amazing ${productName} from Zenith Prime LLC. Order yours today!`;
+        const encodedMessage = encodeURIComponent(shareMessage);
+        const whatsappURL = `https://wa.me/?text=${encodedMessage}`;
+        window.open(whatsappURL, "_blank");
+      }
+    </script>
+  </body>
+</html>

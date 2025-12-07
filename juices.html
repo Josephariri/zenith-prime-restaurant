@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zenith Prime LLC - Fresh Fruit Juices</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style>
+      /* Specific styling for the category page header (reused structure) */
+      .category-hero {
+        background-color: var(--navy-blue);
+        color: var(--white);
+        padding: 120px 5% 40px;
+        text-align: center;
+        border-bottom: 5px solid var(--gold);
+      }
+      .category-hero h2 {
+        font-size: 3rem;
+        color: var(--gold);
+        margin-bottom: 10px;
+      }
+      .category-hero p {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+      }
+      .back-link {
+        display: inline-block;
+        color: var(--gold);
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 15px;
+        border: 1px solid var(--gold);
+        border-radius: 5px;
+        transition: background-color 0.3s;
+      }
+      .back-link:hover {
+        background-color: var(--gold);
+        color: var(--navy-blue);
+      }
+
+      /* Adjust main layout for the full category view */
+      main {
+        padding-top: 20px;
+      }
+
+      #juice-list .product-list {
+        justify-content: start;
+      }
+
+      #juice-list .product-card {
+        flex: 1 1 calc(30% - 20px);
+        margin-bottom: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="category-hero">
+      <h2>🍹 Zenith Prime Fresh Fruit Juices</h2>
+      <p>
+        Pure, natural, and invigorating. Squeezed fresh daily to give you the
+        perfect boost.
+      </p>
+      <a href="index.html#juices" class="back-link"
+        ><i class="fas fa-chevron-left"></i> Back to Main Menu</a
+      >
+    </div>
+
+    <main id="juice-list">
+      <div class="product-list">
+        <div class="product-card">
+          <img
+            src="placeholder_juice_tropical.jpg"
+            alt="Tropical Blend Juice"
+          />
+          <h4>Tropical Zenith Blend</h4>
+          <p>
+            A powerhouse blend of **Mango, Pineapple, Ginger**, and a touch of
+            lime. Refreshing and zesty.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Tropical Zenith Blend Juice')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Tropical Zenith Blend Juice')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="placeholder_juice_watermelon.jpg"
+            alt="Watermelon Zest Juice"
+          />
+          <h4>Watermelon Zest</h4>
+          <p>
+            Hydrating **Watermelon** juice with a bright splash of **Mint** and
+            **Lemon**. Perfect for a hot day.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Watermelon Zest Juice')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Watermelon Zest Juice')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="placeholder_juice_orange.jpg" alt="Orange Sunrise Juice" />
+          <h4>Classic Orange Sunrise</h4>
+          <p>
+            Simple, classic, and 100% fresh-squeezed **Orange** juice. Rich in
+            Vitamin C.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Classic Orange Sunrise Juice')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Classic Orange Sunrise Juice')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="placeholder_juice_green.jpg"
+            alt="Green Power Detox Juice"
+          />
+          <h4>🌿 Green Power Detox</h4>
+          <p>
+            A nutrient-dense mix of **Apple, Cucumber, Celery, Spinach**, and
+            **Ginger**. Clean and crisp.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Green Power Detox Juice')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Green Power Detox Juice')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="placeholder_juice_beet.jpg"
+            alt="Beetroot & Carrot Immunity Juice"
+          />
+          <h4>Beet & Carrot Immunity</h4>
+          <p>
+            Sweet **Carrot** and earthy **Beetroot** blended with a hint of
+            **Apple** for maximum health benefits.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Beet & Carrot Immunity Juice')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Beet & Carrot Immunity Juice')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="placeholder_juice_pineapple.jpg"
+            alt="Pineapple Mint Cooler"
+          />
+          <h4>Pineapple Mint Cooler</h4>
+          <p>
+            Sweet and tangy **Pineapple** juice with crushed ice and a strong
+            **Mint** leaf infusion.
+          </p>
+          <div class="actions">
+            <button onclick="orderProduct('Pineapple Mint Cooler Juice')">
+              Order Now
+            </button>
+            <button
+              class="share-btn"
+              onclick="shareProduct('Pineapple Mint Cooler Juice')"
+            >
+              <i class="fab fa-whatsapp"></i> Share
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Zenith Prime LLC. All rights reserved.</p>
+      <p>Contact: +2348169951500</p>
+    </footer>
+
+    <script>
+      // Re-use the JavaScript functions from index.html
+      const whatsappNumber = "2348169951500";
+
+      function orderProduct(productName) {
+        const orderDetails = `New Order Request:\nProduct: ${productName} (Juices Page)\n\n[Please enter your Name, Address, and Quantity here]`;
+        const encodedMessage = encodeURIComponent(orderDetails);
+        const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+        window.open(whatsappURL, "_blank");
+      }
+
+      function shareProduct(productName) {
+        const shareMessage = `I want you to buy me this! Check out the amazing ${productName} from Zenith Prime LLC. Order yours today!`;
+        const encodedMessage = encodeURIComponent(shareMessage);
+        const whatsappURL = `https://wa.me/?text=${encodedMessage}`;
+        window.open(whatsappURL, "_blank");
+      }
+    </script>
+  </body>
+</html>
